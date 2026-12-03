@@ -1,5 +1,9 @@
 ## Список последних изменений
 
+### 02-12-2026
+**Добавлено**
+- В [блок `buttons` дескриптора](#/developer-guide/app-descriptor#3-blok-buttons) добавлена точка встраивания для [Глобальных кастомных кнопок](#/developer-guide/custom-buttons#3-globalnye-knopki): `global.application.menu`.
+
 ### 01-12-2026
 **Изменено**
 - [Иконка решения](#/getting-started/visual-materials#2-ikonka-resheniya) обязательна только для публичных решений.

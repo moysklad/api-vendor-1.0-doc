@@ -771,7 +771,7 @@
 - **document.supply.list** — список Приемок
 - **document.move.edit** — документ Перемещение
 - **document.move.list** — список Перемещений
-- **document.operation.list** — общий реестр «Документы»
+- **document.operation.list** — общий список Документов
 - **document.enter.edit** — документ Оприходование
 - **document.enter.list** — список Оприходований
 - **document.paymentin.edit** — документ Входящий платеж

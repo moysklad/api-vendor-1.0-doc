@@ -3,6 +3,7 @@
 ### 09-12-2026
 **Добавлено**
 - В [блок `buttons` дескриптора](#/developer-guide/app-descriptor#3-blok-buttons) добавлена точка встраивания `document.operation.list` для общего реестра «Документы». В [обработчике нажатия](#/vendor-api/vendor-endpoints#3-obrabotka-nazhatiya-na-kastomnuyu-knopku) приведён пример `selected` с документами разных типов.
+
 ### 02-12-2026
 **Добавлено**
 - В [блок `buttons` дескриптора](#/developer-guide/app-descriptor#3-blok-buttons) добавлена точка встраивания для [Глобальных кастомных кнопок](#/developer-guide/custom-buttons#3-globalnye-knopki): `global.application.menu`.

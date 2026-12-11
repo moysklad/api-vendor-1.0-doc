@@ -50,18 +50,8 @@ python3 scripts/check-doc-links.py --markdown-dir md
 
 Адреса API `https://api.moysklad.ru/api/remap/1.2` и `https://apps-api.moysklad.ru/api/vendor/1.0` не проверяются по HTTP. Внешний адрес, который недоступен из CI, но проверен вручную, можно добавить в `scripts/check-doc-links-allowlist.txt`: он будет отмечен как `INFO`.
 
-Правила оформления Markdown (`test:md`) выполняются при сборке в [remap-deployer](https://git.company.lognex/moysklad/remap-deployer), а не в GitHub Actions.
+Правила оформления Markdown (`test:md`) проверяются при сборке документации.
 
 ## Публикация
 
-Preview ветки собирается вручную в remap-deployer. Параметры: `api=vendor_10` и `branch` — имя ветки этого репозитория.
-
-[Запустить preview](https://git.company.lognex/moysklad/remap-deployer/-/pipelines/new?ref=master&var%5Bapi%5D=vendor_10&var%5Bbranch%5D=)
-
-Адрес результата: `https://moysklad.pages.lognex/remap-deployer/vendor_10/<ветка>/`.
-
-Production-выкладка тоже запускается вручную. Параметр `deploy_target=vendor-api`. `source_sha` можно не указывать: тогда берётся текущий `master`. Если к моменту выкладки `master` уже другой, запуск пропускается.
-
-[Запустить production](https://git.company.lognex/moysklad/remap-deployer/-/pipelines/new?ref=master&var%5Bdeploy_target%5D=vendor-api)
-
-Подробности обеих схем — в [README remap-deployer](https://git.company.lognex/moysklad/remap-deployer/-/blob/master/README.md).
+Ветка `master` этого репозитория обновляется автоматически после публикации изменений на https://dev.moysklad.ru/doc/api/vendor/1.0/.

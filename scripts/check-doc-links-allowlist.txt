@@ -1,2 +1,3 @@
 # Manually verified external URLs that may be unavailable from CI networks.
 https://reestr.digital.gov.ru/
+https://play.google.com/store/apps/details?id=com.lognex.moysklad.mobile

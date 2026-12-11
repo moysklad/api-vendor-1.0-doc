@@ -387,6 +387,8 @@ def check_external_link(
     detail = result.detail
     if result.final_url and result.final_url != url:
         detail = f"{detail}; final_url={result.final_url}"
+    if result.detail and result.detail.startswith("HTTP 429"):
+        return None, CheckInfo("EXTERNAL_LINK_RATE_LIMITED", link, detail)
     return CheckError("EXTERNAL_LINK_BROKEN", link, detail), None
 
 

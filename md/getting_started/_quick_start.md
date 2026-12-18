@@ -31,7 +31,7 @@ SaaS-сервис управления торговлей [МойСклад](htt
 
 1. Создайте бизнес-логику решения на сервере.
 
-2. Создайте черновик решения в [личном кабинете разработчика](#/cabinet/developer-cabinet#1-lichnyj-kabinet-razrabotchika), используя один из примеров [дескриптора](#/developer-guide/app-descriptor#2-deskriptor-resheniya). После создания черновика вы получите `appId`, `appUid` и Секретный ключ (`secretKey`), необходимые для работы с Vendor API.
+2. Создайте черновик решения в [личном кабинете разработчика](#/cabinet/developer-cabinet#1-lichnyj-kabinet-razrabotchika), используя один из примеров [дескриптора](#/developer-guide/app-descriptor#2-deskriptor-resheniya). После создания черновика вы получите `appId`, `appUid` и секретный ключ (`secretKey`), необходимые для работы с Vendor API.
 
 3. Реализуйте эндпоинты согласно спецификации [Vendor API 1.0](#/vendor-api/authentication#1-vendor-api-10), чтобы обрабатывать [события](#/vendor-api/vendor-endpoints#2-rest-endpointy-na-storone-razrabotchika-reshenij) решения. При установке и возобновлении решения МойСклад передает [токен для доступа](#/developer-guide/json-api-token-access#2-dostup-po-tokenu-k-json-api) к [JSON API 1.2](https://dev.moysklad.ru/doc/api/remap/1.2).
 

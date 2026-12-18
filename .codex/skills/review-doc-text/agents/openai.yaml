@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Doc Text"
+  short_description: "Check and edit Vendor API documentation text"
+  default_prompt: "Use $review-doc-text to check or edit Vendor API documentation texts."

@@ -21,8 +21,8 @@ SaaS-сервис управления торговлей [МойСклад](htt
 
 * [JSON API 1.2](https://dev.moysklad.ru/doc/api/remap/1.2)
 * [Loyalty API 1.0](https://dev.moysklad.ru/doc/api/loyalty/1.0)
-* [FiscalAPI 1.0](https://dev.moysklad.ru/doc/api/fiscal/1.0)
-* [QRPay API 1.0](https://dev.moysklad.ru/doc/api/qr-pay/1.0)
+* [Fiscal API 1.0](https://dev.moysklad.ru/doc/api/fiscal/1.0)
+* [QrPay API 1.0](https://dev.moysklad.ru/doc/api/qr-pay/1.0)
 
 Решения телефонии используют [Phone API 1.0](https://dev.moysklad.ru/doc/api/phone/1.0).
 Процесс создания решений телефонии описан в [Сценарии работы с Phone API 1.0](https://dev.moysklad.ru/doc/api/phone/1.0/#%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D0%B9-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B).
@@ -31,7 +31,7 @@ SaaS-сервис управления торговлей [МойСклад](htt
 
 1. Создайте бизнес-логику решения на сервере.
 
-2. Создайте черновик решения в [личном кабинете разработчика](#/cabinet/developer-cabinet#1-lichnyj-kabinet-razrabotchika), используя один из примеров [дескриптора](#/developer-guide/app-descriptor#2-deskriptor-resheniya). После создания черновика вы получите `appId`, `appUid`, secret key, необходимые для работы с Vendor API.
+2. Создайте черновик решения в [личном кабинете разработчика](#/cabinet/developer-cabinet#1-lichnyj-kabinet-razrabotchika), используя один из примеров [дескриптора](#/developer-guide/app-descriptor#2-deskriptor-resheniya). После создания черновика вы получите `appId`, `appUid` и Секретный ключ (`secretKey`), необходимые для работы с Vendor API.
 
 3. Реализуйте эндпоинты согласно спецификации [Vendor API 1.0](#/vendor-api/authentication#1-vendor-api-10), чтобы обрабатывать [события](#/vendor-api/vendor-endpoints#2-rest-endpointy-na-storone-razrabotchika-reshenij) решения. При установке и возобновлении решения МойСклад передает [токен для доступа](#/developer-guide/json-api-token-access#2-dostup-po-tokenu-k-json-api) к [JSON API 1.2](https://dev.moysklad.ru/doc/api/remap/1.2).
 
@@ -46,7 +46,7 @@ SaaS-сервис управления торговлей [МойСклад](htt
 
 7. Решение можно встроить в интерфейс мобильного приложения МоегоСклада. Для этого нужно реализовать страницу [мобильного окна](#/developer-guide/iframes#3-mobilnye-prilozheniya) и обновить тег `iframes` в [дескрипторе](#/developer-guide/app-descriptor#2-deskriptor-resheniya).
 
-8. Если решение поддерживает работу с системой лояльности, реализуйте на своей стороне поддержку Loyalty API и после установки решения сохраните настройки программы лояльности через [запрос изменения настроек лояльности на аккаунте](#/vendor-api/moysklad-endpoints#3-izmenenie-nastroek-loyalnosti-na-akkaunte). Подробнее про процесс взаимодействия с системами лояльности см. [Сценарии работы с LoyaltyAPI](https://dev.moysklad.ru/doc/api/loyalty/1.0/#scenarij-raboty).
+8. Если решение поддерживает работу с системой лояльности, реализуйте на своей стороне поддержку Loyalty API и после установки решения сохраните настройки программы лояльности через [запрос изменения настроек лояльности на аккаунте](#/vendor-api/moysklad-endpoints#3-izmenenie-nastroek-loyalnosti-na-akkaunte). Подробнее про процесс взаимодействия с системами лояльности см. [Сценарии работы с Loyalty API](https://dev.moysklad.ru/doc/api/loyalty/1.0/#scenarij-raboty).
 
 9. Если решение поддерживает работу с операциями фискализации, реализуйте на своей стороне поддержку [Fiscal API](https://dev.moysklad.ru/doc/api/fiscal/1.0).
 
@@ -58,11 +58,11 @@ SaaS-сервис управления торговлей [МойСклад](htt
 
 Чтобы разместить решение в каталоге:
 
-1. Создать Черновик решения в личном кабинете разработчика.
-2. После создания Черновика на странице редактирования решения будет доступен [Секретный ключ](#/vendor-api/authentication#3-sekretnyj-klyuch-secretkey) (Secret Key).
-3. Создать [аккаунт разработчика](#/cabinet/developer-cabinet#2-otladka-reshenij-na-akkauntah-razrabotchika), привязав [аккаунт МоегоСклада](https://online.moysklad.ru/) к аккаунту в [личном кабинете разработчика](#/cabinet/developer-cabinet#1-lichnyj-kabinet-razrabotchika).
-4. Протестировать и отладить решение на аккаунте разработчика.
-5. Отправить решение на модерацию через личный кабинет разработчика.
+1. Создайте черновик решения в личном кабинете разработчика.
+2. После создания черновика на странице редактирования решения будет доступен [Секретный ключ](#/vendor-api/authentication#3-sekretnyj-klyuch-secretkey) (`secretKey`).
+3. Создайте [аккаунт разработчика](#/cabinet/developer-cabinet#2-otladka-reshenij-na-akkauntah-razrabotchika), привязав [аккаунт МоегоСклада](https://online.moysklad.ru/) к аккаунту в [личном кабинете разработчика](#/cabinet/developer-cabinet#1-lichnyj-kabinet-razrabotchika).
+4. Протестируйте и отладьте решение на аккаунте разработчика.
+5. Отправьте решение на модерацию через личный кабинет разработчика.
 
 Далее сотрудник МоегоСклада проверяет решение. Если решение проходит проверку, оно публикуется в каталоге решений в течение 2 рабочих дней. Если решение не проходит проверку, оно возвращается разработчику для устранения замечаний.
 
@@ -79,7 +79,7 @@ SaaS-сервис управления торговлей [МойСклад](htt
 * Активация с получением токена доступа к JSON API 1.2 и деактивация по Vendor API
 * Хранение состояния установок решений в БД (SQLite)
 * [Сохранение пользовательских настроек](#/vendor-api/suspend-and-resume#3-sohranenie-nastroek-pri-priostanovke-resheniya) при приостановке и удалении решения с восстановлением при возобновлении и повторной установке
-* Использование [основного окна](#/developer-guide/iframes#2-okna-iframes) для настройки решения администратором аккаунта с обновлением статуса в каталоге решений
+* Использование [главного окна](#/developer-guide/iframes#2-okna-iframes) для настройки решения администратором аккаунта с обновлением статуса в каталоге решений
 * Получение [контекста пользователя](#/developer-guide/user-context#2-kontekst-polzovatelya): отображение информации о пользователе, проверка прав администратора
 * Получение данных из JSON API 1.2
 * Встраивание [виджетов](#/developer-guide/widgets#2-vidzhety) в Заказ покупателя и Счет покупателю. Работа с виджетами через [JS Widget SDK](#/developer-guide/widget-sdk#2-sdk-dlya-vidzhetov)
